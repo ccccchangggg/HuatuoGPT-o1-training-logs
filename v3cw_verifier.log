@@ -1,0 +1,4 @@
+loading verifier on cuda:0 ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/255 [00:00<?, ?it/s]Loading weights: 100%|██████████| 255/255 [00:00<00:00, 4669.98it/s]
+VERIFIER_READY http://127.0.0.1:28040/score
