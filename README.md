@@ -22,3 +22,16 @@
 - 100/100 步完成，耗时约 5 小时（180s/步）
 - 最终指标：reward 6.58，正确率 55.5%，kl 0.00067（学习率 5e-6 偏保守，策略接近冻结）
 - 产物：LoRA 适配器 167M（final/adapter_model.safetensors）
+
+## v4_r2 训练（进行中）
+
+- 状态：训练进行中，本目录文件为截至约 240/300 步的快照
+- SwanLab：https://swanlab.cn/@LiuC/HuatuoGPT-o1-Qwen3 （run `grpo_lora_v4_r2`）
+- v4 配方：lr 3e-5、300 步、num_iterations=2、beta=0、mask_truncated_completions
+
+| 文件 | 说明 |
+|---|---|
+| `training_v4_r2_inprogress.txt.gz` | v4_r2 训练全量日志（清洗后压缩，随训练持续更新） |
+| `metrics_v4_r2.jsonl` | 每步指标提取 |
+| `07_prefilter_v4b.log` | 预筛 12000 题结果（3403 题池） |
+| `05_prefilter_v4_failed.log` / `06_training_v4_failed.log` | /home 满盘导致的失败诊断 |
