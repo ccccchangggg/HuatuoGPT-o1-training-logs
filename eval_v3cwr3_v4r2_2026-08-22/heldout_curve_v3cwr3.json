@@ -1,0 +1,110 @@
+[
+  {
+    "model": "default",
+    "n": 500,
+    "mean_score": 0.417693172454834,
+    "judged_correct_rate": 0.42,
+    "think_complete_rate": 0.902,
+    "mean_chars": 4679,
+    "minutes": 1.8109026948610942
+  },
+  {
+    "model": "step10",
+    "n": 500,
+    "mean_score": 0.4137608547210693,
+    "judged_correct_rate": 0.414,
+    "think_complete_rate": 0.906,
+    "mean_chars": 4659,
+    "minutes": 1.900457775592804
+  },
+  {
+    "model": "step100",
+    "n": 500,
+    "mean_score": 0.42907541465759275,
+    "judged_correct_rate": 0.426,
+    "think_complete_rate": 0.914,
+    "mean_chars": 4583,
+    "minutes": 1.756804339090983
+  },
+  {
+    "model": "step20",
+    "n": 500,
+    "mean_score": 0.4322304973602295,
+    "judged_correct_rate": 0.438,
+    "think_complete_rate": 0.914,
+    "mean_chars": 4625,
+    "minutes": 1.8501869161923727
+  },
+  {
+    "model": "step30",
+    "n": 500,
+    "mean_score": 0.43244950103759766,
+    "judged_correct_rate": 0.434,
+    "think_complete_rate": 0.922,
+    "mean_chars": 4613,
+    "minutes": 1.7778011560440063
+  },
+  {
+    "model": "step40",
+    "n": 500,
+    "mean_score": 0.43468863677978514,
+    "judged_correct_rate": 0.438,
+    "think_complete_rate": 0.896,
+    "mean_chars": 4558,
+    "minutes": 1.8219361146291098
+  },
+  {
+    "model": "step50",
+    "n": 500,
+    "mean_score": 0.4045809154510498,
+    "judged_correct_rate": 0.404,
+    "think_complete_rate": 0.89,
+    "mean_chars": 4587,
+    "minutes": 1.836419645945231
+  },
+  {
+    "model": "step60",
+    "n": 500,
+    "mean_score": 0.43562147903442383,
+    "judged_correct_rate": 0.436,
+    "think_complete_rate": 0.912,
+    "mean_chars": 4643,
+    "minutes": 1.787696353594462
+  },
+  {
+    "model": "step70",
+    "n": 500,
+    "mean_score": 0.42902590560913084,
+    "judged_correct_rate": 0.432,
+    "think_complete_rate": 0.88,
+    "mean_chars": 4745,
+    "minutes": 1.9293429414431253
+  },
+  {
+    "model": "step80",
+    "n": 500,
+    "mean_score": 0.4389476089477539,
+    "judged_correct_rate": 0.45,
+    "think_complete_rate": 0.914,
+    "mean_chars": 4549,
+    "minutes": 1.8177754799524943
+  },
+  {
+    "model": "step90",
+    "n": 500,
+    "mean_score": 0.40078239250183106,
+    "judged_correct_rate": 0.396,
+    "think_complete_rate": 0.914,
+    "mean_chars": 4591,
+    "minutes": 1.7657028754552206
+  },
+  {
+    "model": "final",
+    "n": 500,
+    "mean_score": 0.42476328086853027,
+    "judged_correct_rate": 0.428,
+    "think_complete_rate": 0.914,
+    "mean_chars": 4595,
+    "minutes": 1.877990965048472
+  }
+]
